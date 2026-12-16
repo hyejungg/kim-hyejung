@@ -1,6 +1,6 @@
 {
   "name": "kim-hyejung",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Kim Hyejung — run npx kim-hyejung to see it",
   "type": "module",
   "engines": {
