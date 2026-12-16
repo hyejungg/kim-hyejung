@@ -6,14 +6,23 @@
   "engines": {
     "node": ">=20.12.0"
   },
-  "bin": "./index.js",
+  "bin": {
+    "kim-hyejung": "index.js"
+  },
   "scripts": {
     "start": "node index.js"
   },
-  "keywords": ["terminal", "profile", "card", "cli"],
+  "keywords": [
+    "terminal",
+    "profile",
+    "card",
+    "cli"
+  ],
   "author": "Kim Hyejung <hyejungg.dev@gmail.com>",
   "license": "MIT",
-  "files": ["index.js"],
+  "files": [
+    "index.js"
+  ],
   "dependencies": {
     "boxen": "^8.0.1"
   }
